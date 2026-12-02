@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T12:58:58.282Z",
+  "generated_at": "2026-12-02T16:12:47.020Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -229,6 +229,19 @@
       "path": "problems/0023-softmax-activation-function-implementation",
       "first_solved_at": "2026-12-02T12:58:56.572Z",
       "last_pushed_at": "2026-12-02T12:58:56.572Z",
+      "language": "python",
+      "lines": 10
+    },
+    "intuition:score-a-forecaster": {
+      "kind": "intuition",
+      "id": "score-a-forecaster",
+      "title": "Score a forecaster",
+      "difficulty": "easy",
+      "category": "Chance and surprise",
+      "url": "https://www.deep-ml.com/intuition/score-a-forecaster",
+      "path": "intuition/score-a-forecaster-score-a-forecaster",
+      "first_solved_at": "2026-12-02T16:12:45.813Z",
+      "last_pushed_at": "2026-12-02T16:12:45.813Z",
       "language": "python",
       "lines": 10
     }
